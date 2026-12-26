@@ -1,0 +1,2 @@
+# circulant graph on Z/13 with differences {1,5}: 26 edges, maxcut 20
+# m=25: delete (0,1); m=24: delete (0,1),(0,12); m=23: also delete (4,9)
