@@ -32,8 +32,7 @@ Zenodo/DataCite (no f(24) value located). Dated searches, not a
 priority proof. The f(24) ≥ 18 side depends on OEIS f(23) = 18,
 declared and not reproved.
 
-Repository: see README.md in this package for the GitHub URL once
-published. Rerun: ./run.sh, or python3 verify.py (ALL CHECKS PASS).
+Repository: https://github.com/davidbp87-droid/erdos-581-f24-witness-bounds
 
 Publish consent: yes.
 
